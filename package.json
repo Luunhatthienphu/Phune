@@ -1,0 +1,17 @@
+{
+  "name": "mcpe-bedrock-bot",
+  "version": "1.0.0",
+  "description": "Replit-ready Minecraft Bedrock (PE) bot example (1.21.100) using prismarine-auth + bedrock-protocol. You MUST supply your own Microsoft account tokens via the interactive device code flow described in README.",
+  "main": "index.js",
+  "scripts": {
+    "start": "bash start.sh"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.48.0",
+    "prismarine-auth": "^2.7.0",
+    "dotenv": "^16.0.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
